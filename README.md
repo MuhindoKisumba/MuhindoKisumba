@@ -1,6 +1,6 @@
 # 👋 À PROPOS DE MOI :
 
-🎓 M aster en Informatique de Gestion | Data Analyst | Administrateur Réseaux & Systèmes
+🎓 Master en Informatique de Gestion | Data Analyst | Administrateur Réseaux & Systèmes
 
 Passionné par les technologies de l'information, l'analyse des données, les systèmes d'information, les réseaux informatiques et la cybersécurité.
 
