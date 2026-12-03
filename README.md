@@ -1,13 +1,3 @@
-
-## 📊 STATISTIQUES GITHUB
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TON_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)
-
-## 🔥 ACTIVITÉ GITHUB
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=TON_USERNAME&theme=tokyonight&hide_border=false)](https://git.io/streak-stats)
-
-
 # 👋 À PROPOS DE MOI :
 
 🎓 Master en Informatique de Gestion | Data Analyst | Administrateur Réseaux & Systèmes
@@ -166,6 +156,14 @@ Mon objectif est de transformer les données en informations stratégiques, de c
 - Cisco CyberOps Associate
 - Hikvision Certified Security Associate (HCSA)
 ---
+
+## 📊 STATISTIQUES GITHUB
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TON_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)
+
+## 🔥 ACTIVITÉ GITHUB
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=TON_USERNAME&theme=tokyonight&hide_border=false)](https://git.io/streak-stats)
 
 
 ## 💻 LANGAGES LES PLUS UTILISÉS
