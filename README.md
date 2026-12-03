@@ -1,6 +1,6 @@
 # 💫 About Me:
 
-Master en Informatique de Gestion | Expert en 👉🏾 🌐 Réseaux Informatiques | 🔐 Cybersécurité🐧 Linux | 🐍 Python | 🗄 PostgreSQL • SQL Server | 📊 Power BI
+Master en Informatique de gestion 👉🏿 Data Analytics | Power BI | Excel | Python | R 
 
 
 ## 🌐 Socials:
