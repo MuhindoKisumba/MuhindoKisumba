@@ -1,3 +1,13 @@
+
+## 📊 STATISTIQUES GITHUB
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TON_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)
+
+## 🔥 ACTIVITÉ GITHUB
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=TON_USERNAME&theme=tokyonight&hide_border=false)](https://git.io/streak-stats)
+
+
 # 👋 À PROPOS DE MOI :
 
 🎓 Master en Informatique de Gestion | Data Analyst | Administrateur Réseaux & Systèmes
@@ -132,25 +142,18 @@ Mon objectif est de transformer les données en informations stratégiques, de c
 
 ### 📊 A. Analyse des données et Business Intelligence
 
-- Microsoft Power BI Data Analyst Associate (PL-300)
-- Google Data Analytics Professional Certificate
 - Microsoft Office Specialist Excel Expert (MO-211)
 - Python Institute Certified Associate Data Analyst (PCAD)
-- Microsoft Fabric Analytics Engineer (DP-600)
-- Google Advanced Data Analytics Professional Certificate
 - Google Business Intelligence Professional Certificate
 
 ### 🗄️ B. Bases de données
 
 - EDB PostgreSQL Associate
-- Microsoft Certified: Azure Database Administrator Associate
 
 ### 🌐 C. Réseaux et télécommunications
 
 - Cisco Certified Network Associate (CCNA 200-301)
 - MikroTik Certified Network Associate (MTCNA)
-- MikroTik Certified Routing Engineer (MTCRE)
-- MikroTik Certified Security Engineer (MTCSE)
 
 ### 🖥️ D. Administration systèmes
 
@@ -162,22 +165,12 @@ Mon objectif est de transformer les données en informations stratégiques, de c
 - CompTIA Security+
 - Cisco CyberOps Associate
 - Hikvision Certified Security Associate (HCSA)
-
-*Liste de certifications à préparer et à obtenir progressivement. Les intitulés et la disponibilité des examens sont à vérifier auprès des organismes certificateurs.*
-
 ---
 
-## 📊 STATISTIQUES GITHUB
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TON_USERNAME&show_icons=true&theme=tokyonight)
-
-## 🔥 ACTIVITÉ GITHUB
-
-![GitHub Streak](https://streak-stats.demolab.com?user=TON_USERNAME&theme=tokyonight)
 
 ## 💻 LANGAGES LES PLUS UTILISÉS
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TON_USERNAME&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TON_USERNAME&layout=compact&theme=tokyonight&langs_count=10&hide_border=false)
 
 ---
 
