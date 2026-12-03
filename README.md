@@ -159,16 +159,15 @@ Mon objectif est de transformer les données en informations stratégiques, de c
 
 ## 📊 STATISTIQUES GITHUB
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TON_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abdielkisumba&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)
 
 ## 🔥 ACTIVITÉ GITHUB
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=TON_USERNAME&theme=tokyonight&hide_border=false)](https://git.io/streak-stats)
-
+[![GitHub Streak](https://streak-stats.demolab.com?user=abdielkisumba&theme=tokyonight&hide_border=false)](https://git.io/streak-stats)
 
 ## 💻 LANGAGES LES PLUS UTILISÉS
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TON_USERNAME&layout=compact&theme=tokyonight&langs_count=10&hide_border=false)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abdielkisumba&layout=compact&theme=tokyonight&langs_count=10&hide_border=false)
 
 ---
 
