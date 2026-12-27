@@ -1,5 +1,5 @@
 <!--
-  README de profil GitHub — Muhindo Kisumba
+  README de profil GitHub — Muhindo Kisumba Abdiel
   Dépôt à utiliser : https://github.com/MuhindoKisumba/MuhindoKisumba
   Remplacez les liens de contact et les projets d'exemple par vos informations réelles.
 -->
@@ -11,7 +11,7 @@
     alt="Bannière animée de bienvenue"
   />
 
-  <h1 style="color:#0B1F3A;">MUHINDO KISUMBA</h1>
+  <h1 style="color:#0B1F3A;">MUHINDO KISUMBA Abdiel</h1>
   <h3>Data Analyst | Administrateur Réseaux & Systèmes | Spécialiste IT</h3>
 
   <p>
@@ -205,7 +205,7 @@ Je suis ouvert aux échanges professionnels, au partage de connaissances et aux 
   <a href="https://github.com/MuhindoKisumba">
     <img src="https://img.shields.io/badge/GitHub-MuhindoKisumba-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <!-- Ajoutez ici votre adresse e-mail professionnelle ou votre profil LinkedIn vérifié. -->
+  muhindokisumba04@gmail.com
 
 </div>
 
